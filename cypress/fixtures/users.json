@@ -1,0 +1,42 @@
+[
+  {
+    "id": 7777777,
+    "username": "keks777",
+    "firstName": "IvanNew",
+    "lastName": "Hlebnikov",
+    "email": "vovanchik@duhovkin.ru",
+    "password": "777",
+    "phone": "+7 (777) 777-12-34",
+    "userStatus": 0
+  },
+  {
+    "id": 7777777,
+    "username": "keks777",
+    "firstName": "IvanOld",
+    "lastName": "Hlebnikov",
+    "email": "vovanchik@pechkin.ru",
+    "password": "777",
+    "phone": "+7 (916) 777-12-34",
+    "userStatus": 0
+  },
+  {
+    "id": 0,
+    "username": "dedmorozzz",
+    "firstName": "Ded",
+    "lastName": "Morozich",
+    "email": "dedmoroz@snegurochka.com",
+    "password": "ZZZ",
+    "phone": "+7 (926) 123-45-67",
+    "userStatus": 0
+  },
+  {
+    "id": 0,
+    "username": "kolobok666",
+    "firstName": "Semyon",
+    "lastName": "Kolobkov",
+    "email": "semen666kolobkov@lisa.net",
+    "password": "ZZZ",
+    "phone": "+7 (916) 666-12-34",
+    "userStatus": 0
+  }
+]

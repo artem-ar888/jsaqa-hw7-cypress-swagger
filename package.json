@@ -1,0 +1,14 @@
+{
+  "name": "jsaqa-hw7-cypress-swagger",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Arafailov Artem",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+},
+  "devDependencies": {
+    "cypress": "^10.6.0"
+  }
+}
