@@ -6,7 +6,7 @@
   "author": "Arafailov Artem",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run"
+    "test": "npx cypress run --record --key 1b34706c-dbfa-472d-abd6-4e76eef3a16a"
 },
   "devDependencies": {
     "cypress": "^10.6.0"
